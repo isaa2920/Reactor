@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://q6ur0ca2icg7"]
+
+[ext_resource type="Texture2D" uid="uid://dckh00vw1u8pc" path="res://levels/tiles/background.png" id="1_tgg0d"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tgg0d"]
+texture = ExtResource("1_tgg0d")
+texture_region_size = Vector2i(64, 64)
+0:0/size_in_atlas = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/z_index = -1
+
+[sub_resource type="TileSet" id="TileSet_b35k0"]
+tile_size = Vector2i(64, 64)
+sources/1 = SubResource("TileSetAtlasSource_tgg0d")
+
+[node name="background_tilemap" type="TileMapLayer"]
+tile_set = SubResource("TileSet_b35k0")
